@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Difference</title>
+</head>
+<body>
+    <h1>Illustrating the Difference between html attribute and dom property </h1>
+    <!-- Dom attribute can  be updated dynamically -->
+    <input type="text" value="my name">
+    <script>
+        let input=document.querySelector('input');
+        console.log(input.value);
+        console.log(input.getAttribute('value'));
+        function getvalue(){
+         console.log(input.value);// is being updated 
+        console.log(input.getAttribute('value')); //remains as we have written
+        }
+    </script>
+</body>
+</html>

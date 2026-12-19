@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Array</title>
+</head>
+<body>
+    <ul type="*"></ul>
+    <script>
+        let array=['id','names','department'];
+        for(let property of array){
+            //to capture the ul
+            let createlist=document.createElement('li');
+            let ul=document.querySelector('ul');
+            createlist.textContent=property;
+            ul.appendChild(createlist);
+        }
+    </script>
+</body>
+</html>

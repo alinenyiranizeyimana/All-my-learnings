@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPAND</title>
+    <style>
+        body{
+            background-color: #eee;
+        }
+        #content{
+            background-color: white;
+            width: 400px;
+            padding: 5px;
+            margin: auto;
+            max-height: 100px;
+             overflow: hidden;/*to hidden remining content */
+        }
+        #link{
+            display: block;
+            text-decoration: none;
+            width: 200px;
+            margin: 20px auto;
+            padding: 5px;
+            background-color: aqua;
+            color: black;
+            text-align: center;
+        }
+        #content.open{
+            max-height: 1000px;
+        }
+    </style>
+</head>
+<body>
+    <div id="content">
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis dicta consequuntur laudantium odit aut facilis voluptatibus quasi distinctio rem. Repellendus unde quam earum! Earum libero numquam unde animi distinctio inventore consequuntur eaque magni voluptatum ullam itaque, eum qui aspernatur totam. Optio, at voluptatibus tempora eaque, maxime illum totam, id doloribus nam illo nulla perferendis suscipit fugiat. Obcaecati, sit quod! Neque praesentium quos adipisci! Enim perferendis ipsam quia esse veritatis iure eos inventore soluta aspernatur, fuga accusamus tempore quaerat officiis explicabo aliquam optio distinctio hic dolore, commodi beatae dolorum voluptate? Iure hic rerum accusamus saepe sed molestiae nemo consectetur, voluptatem optio?
+
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla dolores dolorem facere rem rerum amet corrupti, incidunt voluptatibus minus maxime nobis consequuntur. Aliquid possimus animi, itaque libero repellendus recusandae soluta eius natus ab consequuntur nobis dolore sit aspernatur qui ratione, a quisquam? Iusto voluptas aperiam incidunt perspiciatis error quae facere! Perspiciatis repellendus corporis maiores. Tempore veniam dignissimos architecto porro facere nobis consectetur excepturi. Recusandae aliquid laborum quaerat culpa sequi facilis aperiam iure! Illum, fuga! Laboriosam, eligendi vitae? Fugiat dolores ipsam alias nemo officiis eum inventore natus rerum, eligendi officia aut ipsa quis dolorum voluptas quod vero maiores assumenda ducimus ratione.
+        </p>
+    </div>
+    <div>
+        <a href="#" id="link">expand the content</a>
+    </div>
+    <script>
+        let link=document.getElementById('link');
+        let content=document.getElementById('content');
+        link.onclick=()=>{
+         if(content.className===''){
+            content.className='open';// creating class called open
+         }
+         else{
+            content.className='';
+         }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buttons</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        button{
+            background-color: white;
+            border-color: white;
+            margin: 1em 0;
+            padding: 1em 0 ;
+            width: 400px;
+            cursor: pointer;
+            
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <h1>Changing buttons colors</h1>
+    <!-- We can have multiple classnames -->
+    <button class="blue undo" onclick="blue()">change into blue</button>
+    <button class="green undo" onclick="green()">change into green</button>
+    <button  onclick="undo()">undo the changes</button>
+    </div>
+
+    <script>
+        function blue(){
+            document.getElementsByClassName('blue')[0].style.backgroundColor='blue';
+        }
+        function green(){
+            let colors=document.getElementsByClassName('green')[0];
+            colors.style.backgroundColor='green';
+        }
+        function undo(){
+            let colors=document.getElementsByClassName('undo');
+            for(let i=0;i<colors.length;i++){
+                colors[i].style.backgroundColor='white';            }
+        }
+
+    </script>
+</body>
+</html>

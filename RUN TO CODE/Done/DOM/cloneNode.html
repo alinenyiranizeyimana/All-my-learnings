@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloneNode</title>
+</head>
+<body>
+    <ol type="I">
+        <li>the text to be copied</li>
+    </ol>
+    <script>
+        let olelement=document.querySelector('ol');
+        let lielement=document.querySelector('li');
+        //TO SET TIME INTERVAL
+        setInterval(()=>{
+        olelement.appendChild(lielement.cloneNode(true));//true to clone its descendents
+        },2000);
+    </script>
+</body>
+</html>

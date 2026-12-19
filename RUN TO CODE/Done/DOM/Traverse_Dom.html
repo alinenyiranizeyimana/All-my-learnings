@@ -1,0 +1,53 @@
+<!-- to get html snippets inn inspect tool document.documentElement -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traverse Dom</title>
+    <style>
+        *{
+            border: 1px solid burlywood;
+            padding: 15px;
+            margin: 15px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1> Traverse</h1>
+        <div id="traverse">
+            <h2>Traversing a dom tree</h2>
+            <p>The implementation is done using descendents</p>
+        </div>
+        <div id="nametraverse">
+            <p>parentNode, childSiblinngs</p>
+            <p>etc.</p>
+        </div>
+        <div>
+            <ul>
+                <li>HI</li>
+                <li style="background-color: aqua;">Hello</li>
+                 <li>Anyeong</li>
+            </ul>
+        </div>
+        <!-- to illustate siblings -->
+     
+     <!-- <script>
+        let body =document.body;
+        console.log(body);
+        console.log(body.lastChild);//it will be main since the first node is a new line
+     </script>
+ -->
+
+
+
+<!-- we have firstchild , lastchild and childrens  -->
+        <!-- <script>
+            let h2=$0;
+            h2.parentNode.parentNode.style.backgroundColor='cyan';
+        </script> -->
+    </main>
+    <!-- To move from a child to a parent for instance h2->main->body  -->
+</body>
+</html>

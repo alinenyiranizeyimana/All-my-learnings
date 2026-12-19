@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.env
+waterqualityapp-*.json
+android/
+.expo/
+dist/
+build/
+WaterQTS/
+
+Group-1-Survival-Analysis/
+MATLAB/
+
+.git_backup/

@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+body{
+    background: #b8d2cb;
+    font-family: 'Roboto';
+    color:#444;
+    max-width: 960px;
+    margin: 100px auto;
+    padding: 10px;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav h1{
+     margin: 0;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    background: #36cca2;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+form{
+    max-width: 500px;
+}
+input,textarea{
+    display: block;
+    margin: 40px 0px;
+    padding: 6px 10px;
+    width: 100%;
+    border:1px solid #ddd;
+    font-family:'Roboto';
+}
+textarea{
+    min-height: 200px;
+}
+.blog_list{
+    padding: 16px;
+    background-color: rgb(111, 142, 126);
+    color: white;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.blog_list h2{
+    margin: 0;
+}
+.blog_list p{
+    margin-top: 0; 
+}
+.blog_list a{
+    text-decoration: none;
+    color:aqua;
+}
+.details{
+  text-align: center;
+  border-radius: 20px;
+  background-color: rgb(111, 142, 126);
+  overflow: auto;
+  height: 50%;
+  color: white;
+  overflow-wrap: break-word;
+ 
+}
+.details h2{
+    color: #36cca2;
+}
+.delete{
+    margin: 55px 320px;
+    text-align: center;
+    filter:drop-shadow(0px 0px 5px black);
+    color: white;
+    background-color: #36cca2;
+    border-color:#638b80;
+    border-radius: 10px;
+    padding: 20px;
+    padding-bottom: 30px;
+    width: 300px;
+    max-height: 10px;
+    font-family: monospace;
+    font-style: normal;
+}
+.search_bar{
+   display: flex; 
+   width: 32%;
+   max-height: 200px;
+   height: 40px;
+   background: rgb(126, 126, 146);
+   margin-top: 20px;
+   border-radius: 60px;
+   backdrop-filter: blur(4px) saturnate(180%S);
+}
+.search_bar input{
+    margin: 0 10px;
+    width: 200px;
+    background: transparent;
+    border: 0px;
+    outline: none;
+       
+}
+input{
+    color: white;
+}
+::placeholder{
+    color: rgb(244, 235, 235);
+}
+.search_bar button{
+    margin: 6.5px;
+    margin-left: 30px;
+    height: 25px;
+    text-align: center;
+    border: 0;
+    border-radius: 50px;
+    cursor: pointer;
+    
+}
+
+.search_bar button img{
+    width: 15px;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM VS JAVASCRIPT</title>
+</head>
+<body>
+    <p> Difference between Dom and JAVASCRIPT</p>
+    <p>click below  button  to illustrate the Difference</p>
+    <button onclick="newwindow()">click here</button>
+    <script>
+        function newwindow(){
+            let url="http://www.youtube.com";
+            //window object 
+        let theopenedwindow=window.open(url,"_black",'width=500&height=500')
+        //setTimeout with Dom AI to close after 2 seconds
+        setTimeout(()=>{
+         theopenedwindow.close();
+        
+        },2000);
+    }
+    </script>
+</body>
+</html>
+<!-- DOM is not designed for JAVASCRIPT only
+
+forinstance document.body -->

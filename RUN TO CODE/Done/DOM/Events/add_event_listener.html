@@ -1,0 +1,32 @@
+<!-- This is a preferable approach -->
+<!-- we can have multiple events -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event listeners</title>
+</head>
+<body>
+    <button>click here</button>
+    <p id="names"></p>
+    <script>
+        let buto=document.querySelector('button');
+        buto.addEventListener('click',clickthis);
+        //Having multiple events
+        buto.addEventListener('click',clickmethod);
+        let names=document.getElementById('names');
+        function clickthis(){
+            let value=prompt("enter your name","Aline Qn");
+            if(value==null  || value==" "){
+             names.textContent='you cancelled the prompt box';
+            }
+            else
+            names.innerHTML='hello'+" "+value;
+        }
+        function clickmethod(){
+            alert('this is the second events')
+        }
+    </script>
+</body>
+</html>

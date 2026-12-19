@@ -1,0 +1,26 @@
+<!-- it is an event where we use function  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event listeners</title>
+</head>
+<body>
+   <button>click here</button> 
+   <p id="text"></p>
+   <script>
+    let button=document.querySelector('button');
+    console.dir(button);
+    let content=document.getElementById('text');
+    button.onclick=()=>{
+        if(window.confirm('hi'))
+        content.innerHTML='you pressed ok';
+        else
+        content.innerHTML='you pressed cancel';
+
+        
+    }
+   </script>
+</body>
+</html>

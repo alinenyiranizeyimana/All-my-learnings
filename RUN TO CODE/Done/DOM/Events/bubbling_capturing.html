@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Difference between bubblinng and capturing</title>
+</head>
+<body>
+    <div>
+  <p>In capturing the events passed from html upt to the element</p>  
+  <p>In the bubbling at the element where element has to be captured to the top which is window object</p>
+    </div>
+<script>
+    let all_elements=document.querySelectorAll('*');
+    for(element of all_elements){
+    element.addEventListener("click",capturing,true);//we add true to show that it  is in capturing phase
+    }
+    function capturing(){
+        alert("Capturing phase"+this.tagName)
+    }
+    for(element of all_elements){
+        element.addEventListener('click',bubbling);  
+    }
+    function bubbling(){
+        alert("Bubbling phase"+this.tagName)
+    }
+    
+</script>
+</body>
+</html>

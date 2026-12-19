@@ -1,0 +1,33 @@
+<!-- Html collection is live it updates dynamically -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIFFERENCES</title>
+</head>
+<body>
+    <button>HTML COLLECTIONS</button>
+
+    <script>
+        // let collect=document.getElementsByTagName('button');
+        // console.log(collect);
+        // console.log(collect.length);
+        // // to add a node
+        // collect[0].parentNode.appendChild(document.createElement('button'));
+        // console.log(collect);//dynamically added
+        // console.log(collect.length);
+
+        // FOR NODE LISTS IT IS STATIC
+        let query=document.querySelectorAll('button');
+      
+        console.log(query);
+        console.log(query.length);
+        query[0].parentNode.appendChild(document.createElement('button'));
+        query=document.querySelectorAll('button');//we have to capture it in order to get effects
+        console.log(query);
+        console.log(query.length);
+
+    </script>
+</body>
+</html>

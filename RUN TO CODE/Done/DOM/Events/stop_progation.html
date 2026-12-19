@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop propagation</title>
+</head>
+<body>
+    <div id="div_stop">
+     <button>click to see the capture</button>
+    
+    </div>
+    <script>
+        let buto = document.querySelector('button');
+        buto.addEventListener(
+            'click', () => alert('capturing button'), true
+        );
+        let div = document.querySelector('#div_stop');
+        div.addEventListener('click', (event) => {
+            event.stopPropagation(); // Corrected to invoke stopPropagation()
+            alert('capturing div');
+        },true);
+        div.addEventListener('click', () => {
+            // Corrected to invoke stopPropagation()
+            alert('capturing div2');
+        },true);
+    </script>
+</body>
+</html>
+<!-- If they are in the same phase stop propagation will work  so div will be only one to be fired -->
+<!-- to stop all we use stopimmediatepropagation -->

@@ -1,0 +1,116 @@
+
+*{
+  margin: 0;
+  font-family:'Times New Roman';
+  color: #333;
+  background:rgb(242, 240, 245); ;
+}
+
+
+.navbar{
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  max-width: 600px;
+  margin: 0px auto;
+  border-bottom: 1px solid rgb(55, 100, 100);
+}
+.navbar h1{
+  color: rgb(134, 62, 202);
+}
+.navbar .links{
+  margin-left: auto;
+}
+.navbar a{
+  margin-left: 20px;
+  text-decoration: none;
+  padding: 6px;
+  background-color:rgb(134, 62, 202);
+  color:white;
+  border-radius: 20px;
+}
+.navbar a:hover{
+  color:palevioletred;
+}
+.content{
+  max-width: 600px;  margin: 40px auto;
+  padding: 0px;
+}
+
+.blog-preview{
+  padding: 10px 16px;
+  margin: 20px 0;
+  border-bottom: 1px #fafafa;
+
+}
+.blog-preview:hover{
+  box-shadow: 1px 3px 5px rgba(0,0,0,0.1);
+}
+.blog-preview h1{
+   font-size: 20px;
+   color:darkcyan;
+   margin-bottom: 10px;
+}
+.list{
+  margin: 40px;
+  
+}
+.blog-preview a{
+  text-decoration: none;
+}
+
+.Blog_details article h3 {
+  font-size: 20px;
+  color: rgb(91, 91, 167);
+  margin-bottom: 10px;
+}
+.Blog_details article h3 small {
+  color: rgb(91, 91, 167);
+}
+.Blog_details div{
+  margin: 20px 0;
+  box-shadow: 10px 10px 5px rgba(0,0,0,0.1);
+  box-decoration-break: clone;
+  overflow-wrap: break-word;
+ overflow: auto;
+}
+.form_input h2{
+  margin-bottom: 30px;
+  color:rgb(165, 42, 132);
+  font-size: 20px;
+}
+.form_input label{
+  display: block;
+  text-align: left;
+}
+.form_input input, .form_input textarea,.form_input select{
+  margin: 10px 0;
+  padding: 6px 10px;
+  width: 100%;
+  display: block;
+  border: 1px solid rgb(91, 91, 167);
+  display: block;
+  box-sizing: border-box;
+}
+.Blog_details button{
+  background:rgb(165, 42, 132);
+  color: rgb(255, 255, 255);
+  border: 0;
+  padding: 7px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin:  20px 120px;
+}
+.not-found{
+  margin: 20px auto;
+}
+.not-found h2,.not-found p{
+  
+  width: 300px;
+  margin-bottom: 20px;
+}
+.not-found a{
+ margin-top: 30px;
+  text-decoration: none;
+  color: rgb(165, 42, 132);
+}

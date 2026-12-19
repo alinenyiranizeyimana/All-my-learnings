@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delegation application</title>
+    <style>
+        .hide{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="show_hide">
+        <ul>
+            <li>Food
+                <ul>
+                    <li>meat
+                        <ul>
+                            <li>cow</li>
+                            <li>chicken</li>
+                        </ul>
+                    </li>
+                    <li>other
+                        <ul>
+                            <li>vegetables</li>
+                            <li>sweetpotatoes</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>Family hierarchy
+                <ul>
+                    <li>Parents
+                        <ul>
+                            <li>Father</li>
+                            <li>Mother</li>
+                        </ul>
+                    </li>
+                    <li>Children
+                        <ul>
+                            <li>son</li>
+                            <li>daughter</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    
+     
+    <script>
+        let elements = document.getElementById('show_hide');
+    
+        elements.addEventListener('click', showOrHide);
+    
+        function showOrHide(event) {
+            let lielement = event.target;
+            if (lielement.tagName === 'LI') {
+                let ulelement = lielement.querySelector('ul');
+                if (ulelement) {
+                    ulelement.classList.toggle('hide');
+                }
+            }
+        }
+    </script>
+</body>
+
+
+</html>

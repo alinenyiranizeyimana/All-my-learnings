@@ -1,0 +1,33 @@
+<!-- //createElement to add content dynamically -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreateElement</title> 
+</head>
+<body>
+    <h1>CreateElement  is found in the Document object which is the root of document object</h1>
+    <h3>let's append a button</h3>
+    <script>
+        let button=document.createElement('button')// a tag that we want to add
+        //button.textContent='hi'; used to display the given content
+        button.innerHTML='<i>hello</i>'// we can modify the content using tags
+        //to find a parent node
+        let body=document.querySelector('body')
+        // to append created button
+        body.appendChild(button);
+
+
+    //  Insert before h1
+    let paragraph=document.createElement('p');
+    paragraph.textContent='Inserted using insertBefore method';
+    let h1element=document.querySelector('h1');
+     body.insertBefore(paragraph,h1element)
+     // to  insert before a script tag since we don't know which script tag we have to use next child
+    // body.insertBefore(paragraph,h1element.nextElementSibling.nextElementSibling)
+     
+ </script>
+</body>
+</html>

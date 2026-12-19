@@ -1,0 +1,26 @@
+#include <iostream>
+#include <CORBA.h>
+#include "SmartDevice_i.h"
+
+int main(int argc, char** argv) {
+  try {
+    CORBA::ORB_var orb = CORBA::ORB_init(argc, argv);
+    CORBA::Object_var obj = orb->resolve_initial_references("RootPOA");
+
+    PortableServer::POA_var poa = PortableServer::POA::_narrow(obj);
+    PortableServer::POAManager_var manager = poa->the_POAManager();
+    SmartDevices::SmartDevice_var servant = new SmartDevice_i();
+
+    PortableServer::ObjectId_var oid = poa->activate_object(servant);
+    CORBA::Object_var smartDeviceObj = poa->id_to_reference(oid);
+
+    // Publish the object reference using a Naming Service or other means
+
+    std::cout << "Server is ready..." << std::endl;
+    orb->run();
+  } catch (CORBA::Exception& e) {
+    std::cerr << "Exception: " << e << std::endl;
+  }
+
+  return 0;
+}
