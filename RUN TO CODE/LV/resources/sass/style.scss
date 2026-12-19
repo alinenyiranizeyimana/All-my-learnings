@@ -1,0 +1,159 @@
+.antialiased {
+    text-align: center;
+    background-color: white;
+    color: white;
+    margin: auto;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+    text-align: center;
+}
+
+.wrapper {
+    &.student-index {
+        width:50%;
+        margin:auto;
+        text-align: center;
+        padding:50px;
+        background-color: teal;
+
+        .img {
+            width: 100px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .msg {
+            color: #ff0000;
+            font-weight: bold;
+        }
+
+        .student-item {
+            border-bottom: 1px solid #ccc;
+            padding: 10px 0;
+        }
+    }
+}
+footer{
+    color: blue;
+}
+
+
+
+.create {
+
+    &.wapper {
+        margin: 20px;
+        padding: 20px;
+        text-align: center;
+        background-color: rgb(98, 139, 139);
+
+        h2 {
+            
+            color: #333;
+        }
+
+        form {
+           
+            margin-top: 20px;
+
+            label {
+                color:rgb(249, 251, 252);
+                display: block;
+                margin-bottom: 5px;
+            }
+
+            input[type="text"],
+            select {
+               
+                width: 50%;
+                padding: 5px;
+                margin-bottom: 10px;
+            }
+
+            fieldset {
+               
+                border: none;
+                margin-bottom: 10px;
+                color: rgb(253, 251, 251);
+
+                input[type="checkbox"] {
+                    
+                    margin-right: 5px;
+                }
+            }
+
+            input[type="submit"] {
+               
+                padding: 10px 20px;
+                background-color: #3498db;
+                color: #fff;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+//  For details (student Id)
+
+.wrapper {
+    margin: 20px auto;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    background-color: rgb(98, 139, 139);
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .regno, .grade {
+        font-weight: bold;
+    }
+
+    .address {
+        margin-top: 20px;
+        font-weight: bold;
+    }
+
+    ul {
+        padding-left: 20px;
+
+        li {
+            list-style-type: none;
+        }
+    }
+}
+
+.delete {
+    margin: auto;
+    text-align: center;
+
+    fieldset {
+        margin-top: 20px auto;
+        border: none;
+
+        button {
+            padding: 8px 16px;
+            background-color: #e74c3c;
+            border-radius: 10px;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    }
+
+    .back {
+        display: block;
+        margin-top: 20px;
+        text-decoration: none;
+        color: #3498db;
+        margin: auto;
+    }
+}

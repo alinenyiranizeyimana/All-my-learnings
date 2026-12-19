@@ -1,0 +1,16 @@
+body {
+ margin: auto;
+}
+
+#app {
+  
+  padding: 10px;
+  
+}
+
+footer {
+  text-align: center;
+  margin-top: auto;
+  padding: 40px;
+  background-color: #f5f5f5;
+}

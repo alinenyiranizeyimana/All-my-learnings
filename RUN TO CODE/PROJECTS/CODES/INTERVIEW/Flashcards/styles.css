@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+}
+h1{
+    font-size: 20px;
+}
+.question{
+    background-color: gray;
+    width: 50%;
+    border-radius: 10px;
+    padding: 1px;
+    margin: auto;
+    font-weight: bold;
+}
+.answer{
+    background-color: gray;
+    width: 50%;
+    border-radius: 10px;
+    padding: 1px;
+    margin: auto;
+    margin-top: 20px;
+    font-weight: bold; 
+}
+button{
+    margin-top: 100px;
+    text-align: center;
+    background-color: rgb(69, 69, 78);
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
+.check_answer{
+    margin-right: 40px;
+}
+button:hover{
+    transform: scale(1.6);
+}

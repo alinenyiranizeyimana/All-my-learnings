@@ -1,0 +1,11 @@
+
+.antialiased {
+    text-align:center;
+    background-color:gray;
+    color: white;
+}
+img{
+    height:100px;
+    width:100px;
+    text-align: center;
+}

@@ -1,0 +1,127 @@
+.antialiased {
+  text-align: center;
+  background-color: white;
+  color: white;
+  margin: auto;
+}
+
+img {
+  height: 100px;
+  width: 100px;
+  text-align: center;
+}
+
+.wrapper.student-index {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  padding: 50px;
+  background-color: teal;
+}
+.wrapper.student-index .img {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.wrapper.student-index .msg {
+  color: #ff0000;
+  font-weight: bold;
+}
+.wrapper.student-index .student-item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+footer {
+  color: blue;
+}
+
+.create.wapper {
+  margin: 20px;
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(98, 139, 139);
+}
+.create.wapper h2 {
+  color: #333;
+}
+.create.wapper form {
+  margin-top: 20px;
+}
+.create.wapper form label {
+  color: rgb(249, 251, 252);
+  display: block;
+  margin-bottom: 5px;
+}
+.create.wapper form input[type=text],
+.create.wapper form select {
+  width: 50%;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+.create.wapper form fieldset {
+  border: none;
+  margin-bottom: 10px;
+  color: rgb(253, 251, 251);
+}
+.create.wapper form fieldset input[type=checkbox] {
+  margin-right: 5px;
+}
+.create.wapper form input[type=submit] {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.wrapper {
+  margin: 20px auto;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  background-color: rgb(98, 139, 139);
+}
+.wrapper h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.wrapper .regno, .wrapper .grade {
+  font-weight: bold;
+}
+.wrapper .address {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.wrapper ul {
+  padding-left: 20px;
+}
+.wrapper ul li {
+  list-style-type: none;
+}
+
+.delete {
+  margin: auto;
+  text-align: center;
+}
+.delete fieldset {
+  margin-top: 20px auto;
+  border: none;
+}
+.delete fieldset button {
+  padding: 8px 16px;
+  background-color: #e74c3c;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.delete .back {
+  display: block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #3498db;
+  margin: auto;
+}
